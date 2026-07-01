@@ -52,4 +52,5 @@ The analyses are conducted using lme4 and glmmTMB. Are there a bunch of unecessa
 | `fig_3a_recruitment_exploitation_forest_plot.pdf` | Figure 3a: Forest plot for recruitment and deceptions |
 | `fig_3b_wages_exploitation_forest_plot.pdf` | Figure 3b: Forest plot for wage issues |
 | `fig_3c_violence_exploitation_forest_plot.pdf` | Figure 3c: Forest plot for violence |
-| `health_outcomes_heatmap.pdf` | Figure 4: |
+| `health_outcomes_heatmap.pdf` | Figure 4: Heatmap of health model results|
+| `health_regression_results.csv | Supplementary Table S4: Full Health model results-Multiple tables that were just formatted manually|
