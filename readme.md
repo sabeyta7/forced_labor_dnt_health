@@ -29,15 +29,15 @@ Access to the data must come through correspondence with the project PI at: mld2
 The analyses are conducted using lme4 and glmmTMB. Are there a bunch of unecessary packages loaded? Probably, but whatever.
 
 ## Functions (`functions.R`)
-### `analyze_missing_exploitation()`- Analyzing the missingness of the exploitation variables
+#### `analyze_missing_exploitation()`- Analyzing the missingness of the exploitation variables
 
-### `get_overall_predictions()`- A function for the cluster-adjusted prevelance rates
+#### `get_overall_predictions()`- A function for the cluster-adjusted prevelance rates
 
-### `run_multivariate()` - Running the multi-level logistic models for exploitation outcomes
+#### `run_multivariate()` - Running the multi-level logistic models for exploitation outcomes
 
-### `health_models()`- Running the multi-level linear models for the health outcomes
+#### `health_models()`- Running the multi-level linear models for the health outcomes
 
-### `plot_forest_plot()`- Plotting the logistic regression results
+#### `plot_forest_plot()`- Plotting the logistic regression results
 
 ## Outputs
 | File | Description |
