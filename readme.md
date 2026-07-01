@@ -16,14 +16,14 @@ Access to the data must come through correspondence with the project PI at: mld2
 ├── code/
 │   ├── analysis.R          # Main analysis script
 │   └── functions.R         # Helper functions
-├── data/                   # Data directory (not tracked by git)
-├── output/                 # Output directory (not tracked by git)
+├── data/                   # Data directory (not tracked)
+├── output/                 # Output directory (not tracked)
 └── README.md
 ```
 
 ## Requirements
 ### Software
-- R (version X.X.X or higher)
+- Analysis was run on a MacBook pro M3 with 32GB of RAM using R version 4.4.1 and takes just under a minute to run.
 
 ### R Packages
 The analyses are conducted using lme4 and glmmTMB. Are there a bunch of unecessary packages loaded? Probably, but whatever.
